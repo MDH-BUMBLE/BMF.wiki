@@ -1,0 +1,2 @@
+# Welcome to the Blended Metamodeling Framework (BMF) wiki!
+## We introduces Blended Meta-modeling Framework (BMF) for the development of Domain Specific Modeling Languages (DSMLs) through graphical (ECORE) and textual (natural language) notations interchangeably. The high level architecture is shown in Figure below: 
